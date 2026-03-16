@@ -1,0 +1,75 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Horloge Mondiale",
+  "clocksTab": "Horloges",
+  "favoritesTab": "Favoris",
+  "compareTab": "Comparer",
+  "plannerTab": "Planificateur",
+  "converterTab": "Convertisseur",
+  "settingsTitle": "Param\u00e8tres",
+  "searchHint": "Rechercher des villes ou fuseaux horaires...",
+  "addCity": "Ajouter une ville",
+  "removeCity": "Supprimer",
+  "removeFavorite": "Retirer des favoris",
+  "addToFavorites": "Ajouter aux favoris",
+  "pinToTop": "\u00c9pingler en haut",
+  "unpinFromTop": "D\u00e9s\u00e9pingler",
+  "analogClock": "Analogique",
+  "digitalClock": "Num\u00e9rique",
+  "daytime": "Jour",
+  "nighttime": "Nuit",
+  "noClocks": "Aucune horloge. Appuyez sur + pour ajouter une ville.",
+  "noFavorites": "Aucun favori. Ajoutez des villes depuis l'\u00e9cran des horloges.",
+  "noResults": "Aucun r\u00e9sultat trouv\u00e9.",
+  "meetingPlannerTitle": "Planificateur de r\u00e9unions",
+  "findBestTime": "Trouver le meilleur horaire",
+  "addParticipant": "Ajouter un participant",
+  "workingHours": "Heures de travail",
+  "bestMeetingTimes": "Meilleurs horaires de r\u00e9union",
+  "noOverlap": "Aucune heure de travail commune trouv\u00e9e.",
+  "convertTime": "Convertir l'heure",
+  "fromZone": "De",
+  "toZone": "Vers",
+  "selectTimezone": "S\u00e9lectionner un fuseau horaire",
+  "compareTimezones": "Comparer les fuseaux horaires",
+  "selectZonesToCompare": "S\u00e9lectionnez des fuseaux \u00e0 comparer",
+  "businessHours": "Heures de bureau",
+  "themeTitle": "Th\u00e8me",
+  "themeLight": "Clair",
+  "themeDark": "Sombre",
+  "themeSystem": "Syst\u00e8me",
+  "languageTitle": "Langue",
+  "timeFormatTitle": "Format de l'heure",
+  "format12h": "12 heures",
+  "format24h": "24 heures",
+  "about": "\u00c0 propos",
+  "version": "Version {version}",
+  "@version": {
+    "placeholders": {
+      "version": { "type": "String" }
+    }
+  },
+  "currentTimeIn": "Heure actuelle \u00e0 {cityName}",
+  "@currentTimeIn": {
+    "placeholders": {
+      "cityName": { "type": "String" }
+    }
+  },
+  "hoursAhead": "{hours}h d'avance",
+  "@hoursAhead": {
+    "placeholders": {
+      "hours": { "type": "String" }
+    }
+  },
+  "hoursBehind": "{hours}h de retard",
+  "@hoursBehind": {
+    "placeholders": {
+      "hours": { "type": "String" }
+    }
+  },
+  "sameTime": "M\u00eame heure",
+  "cancel": "Annuler",
+  "ok": "OK",
+  "delete": "Supprimer",
+  "confirm": "Confirmer"
+}

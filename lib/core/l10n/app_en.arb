@@ -1,0 +1,75 @@
+{
+  "@@locale": "en",
+  "appTitle": "World Clock",
+  "clocksTab": "Clocks",
+  "favoritesTab": "Favorites",
+  "compareTab": "Compare",
+  "plannerTab": "Planner",
+  "converterTab": "Converter",
+  "settingsTitle": "Settings",
+  "searchHint": "Search cities or time zones...",
+  "addCity": "Add City",
+  "removeCity": "Remove",
+  "removeFavorite": "Remove from favorites",
+  "addToFavorites": "Add to favorites",
+  "pinToTop": "Pin to top",
+  "unpinFromTop": "Unpin",
+  "analogClock": "Analog",
+  "digitalClock": "Digital",
+  "daytime": "Daytime",
+  "nighttime": "Nighttime",
+  "noClocks": "No clocks yet. Tap + to add a city.",
+  "noFavorites": "No favorites yet. Add cities from the clock screen.",
+  "noResults": "No results found.",
+  "meetingPlannerTitle": "Meeting Planner",
+  "findBestTime": "Find Best Time",
+  "addParticipant": "Add Participant",
+  "workingHours": "Working Hours",
+  "bestMeetingTimes": "Best Meeting Times",
+  "noOverlap": "No overlapping working hours found.",
+  "convertTime": "Convert Time",
+  "fromZone": "From",
+  "toZone": "To",
+  "selectTimezone": "Select timezone",
+  "compareTimezones": "Compare Timezones",
+  "selectZonesToCompare": "Select zones to compare",
+  "businessHours": "Business Hours",
+  "themeTitle": "Theme",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeSystem": "System",
+  "languageTitle": "Language",
+  "timeFormatTitle": "Time Format",
+  "format12h": "12-hour",
+  "format24h": "24-hour",
+  "about": "About",
+  "version": "Version {version}",
+  "@version": {
+    "placeholders": {
+      "version": { "type": "String" }
+    }
+  },
+  "currentTimeIn": "Current time in {cityName}",
+  "@currentTimeIn": {
+    "placeholders": {
+      "cityName": { "type": "String" }
+    }
+  },
+  "hoursAhead": "{hours}h ahead",
+  "@hoursAhead": {
+    "placeholders": {
+      "hours": { "type": "String" }
+    }
+  },
+  "hoursBehind": "{hours}h behind",
+  "@hoursBehind": {
+    "placeholders": {
+      "hours": { "type": "String" }
+    }
+  },
+  "sameTime": "Same time",
+  "cancel": "Cancel",
+  "ok": "OK",
+  "delete": "Delete",
+  "confirm": "Confirm"
+}

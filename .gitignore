@@ -1,0 +1,41 @@
+# Dart / Flutter tooling
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE
+*.iml
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Pub
+.pub-cache/
+.pub/
+pubspec.lock
+
+# Coverage
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio build artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Miscellaneous
+*.log
+*.swp
+
+# NOTE: Generated files are intentionally NOT ignored.
+# Files such as *.g.dart, *.freezed.dart, and app_localizations*.dart
+# are committed to the repository so that CI can run without needing
+# an extra build_runner step before analysis and tests.

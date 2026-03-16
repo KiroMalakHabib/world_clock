@@ -1,0 +1,75 @@
+{
+  "@@locale": "es",
+  "appTitle": "Reloj Mundial",
+  "clocksTab": "Relojes",
+  "favoritesTab": "Favoritos",
+  "compareTab": "Comparar",
+  "plannerTab": "Planificador",
+  "converterTab": "Convertidor",
+  "settingsTitle": "Ajustes",
+  "searchHint": "Buscar ciudades o zonas horarias...",
+  "addCity": "Agregar ciudad",
+  "removeCity": "Eliminar",
+  "removeFavorite": "Eliminar de favoritos",
+  "addToFavorites": "Agregar a favoritos",
+  "pinToTop": "Fijar arriba",
+  "unpinFromTop": "Desfijar",
+  "analogClock": "Anal\u00f3gico",
+  "digitalClock": "Digital",
+  "daytime": "D\u00eda",
+  "nighttime": "Noche",
+  "noClocks": "No hay relojes a\u00fan. Toca + para agregar una ciudad.",
+  "noFavorites": "No hay favoritos a\u00fan. Agrega ciudades desde la pantalla de relojes.",
+  "noResults": "No se encontraron resultados.",
+  "meetingPlannerTitle": "Planificador de reuniones",
+  "findBestTime": "Encontrar mejor horario",
+  "addParticipant": "Agregar participante",
+  "workingHours": "Horas laborales",
+  "bestMeetingTimes": "Mejores horarios de reuni\u00f3n",
+  "noOverlap": "No se encontraron horas laborales superpuestas.",
+  "convertTime": "Convertir hora",
+  "fromZone": "De",
+  "toZone": "A",
+  "selectTimezone": "Seleccionar zona horaria",
+  "compareTimezones": "Comparar zonas horarias",
+  "selectZonesToCompare": "Selecciona zonas para comparar",
+  "businessHours": "Horas laborales",
+  "themeTitle": "Tema",
+  "themeLight": "Claro",
+  "themeDark": "Oscuro",
+  "themeSystem": "Sistema",
+  "languageTitle": "Idioma",
+  "timeFormatTitle": "Formato de hora",
+  "format12h": "12 horas",
+  "format24h": "24 horas",
+  "about": "Acerca de",
+  "version": "Versi\u00f3n {version}",
+  "@version": {
+    "placeholders": {
+      "version": { "type": "String" }
+    }
+  },
+  "currentTimeIn": "Hora actual en {cityName}",
+  "@currentTimeIn": {
+    "placeholders": {
+      "cityName": { "type": "String" }
+    }
+  },
+  "hoursAhead": "{hours}h adelante",
+  "@hoursAhead": {
+    "placeholders": {
+      "hours": { "type": "String" }
+    }
+  },
+  "hoursBehind": "{hours}h atr\u00e1s",
+  "@hoursBehind": {
+    "placeholders": {
+      "hours": { "type": "String" }
+    }
+  },
+  "sameTime": "Misma hora",
+  "cancel": "Cancelar",
+  "ok": "Aceptar",
+  "delete": "Eliminar",
+  "confirm": "Confirmar"
+}

@@ -1,0 +1,1143 @@
+[
+  {
+    "name": "New York",
+    "country": "United States",
+    "timezone": "America/New_York",
+    "latitude": 40.7128,
+    "longitude": -74.0060
+  },
+  {
+    "name": "Los Angeles",
+    "country": "United States",
+    "timezone": "America/Los_Angeles",
+    "latitude": 34.0522,
+    "longitude": -118.2437
+  },
+  {
+    "name": "Chicago",
+    "country": "United States",
+    "timezone": "America/Chicago",
+    "latitude": 41.8781,
+    "longitude": -87.6298
+  },
+  {
+    "name": "Houston",
+    "country": "United States",
+    "timezone": "America/Chicago",
+    "latitude": 29.7604,
+    "longitude": -95.3698
+  },
+  {
+    "name": "Phoenix",
+    "country": "United States",
+    "timezone": "America/Phoenix",
+    "latitude": 33.4484,
+    "longitude": -112.0740
+  },
+  {
+    "name": "Philadelphia",
+    "country": "United States",
+    "timezone": "America/New_York",
+    "latitude": 39.9526,
+    "longitude": -75.1652
+  },
+  {
+    "name": "San Francisco",
+    "country": "United States",
+    "timezone": "America/Los_Angeles",
+    "latitude": 37.7749,
+    "longitude": -122.4194
+  },
+  {
+    "name": "Seattle",
+    "country": "United States",
+    "timezone": "America/Los_Angeles",
+    "latitude": 47.6062,
+    "longitude": -122.3321
+  },
+  {
+    "name": "Denver",
+    "country": "United States",
+    "timezone": "America/Denver",
+    "latitude": 39.7392,
+    "longitude": -104.9903
+  },
+  {
+    "name": "Miami",
+    "country": "United States",
+    "timezone": "America/New_York",
+    "latitude": 25.7617,
+    "longitude": -80.1918
+  },
+  {
+    "name": "Atlanta",
+    "country": "United States",
+    "timezone": "America/New_York",
+    "latitude": 33.7490,
+    "longitude": -84.3880
+  },
+  {
+    "name": "Dallas",
+    "country": "United States",
+    "timezone": "America/Chicago",
+    "latitude": 32.7767,
+    "longitude": -96.7970
+  },
+  {
+    "name": "Boston",
+    "country": "United States",
+    "timezone": "America/New_York",
+    "latitude": 42.3601,
+    "longitude": -71.0589
+  },
+  {
+    "name": "Honolulu",
+    "country": "United States",
+    "timezone": "Pacific/Honolulu",
+    "latitude": 21.3069,
+    "longitude": -157.8583
+  },
+  {
+    "name": "Anchorage",
+    "country": "United States",
+    "timezone": "America/Anchorage",
+    "latitude": 61.2181,
+    "longitude": -149.9003
+  },
+  {
+    "name": "Detroit",
+    "country": "United States",
+    "timezone": "America/Detroit",
+    "latitude": 42.3314,
+    "longitude": -83.0458
+  },
+  {
+    "name": "Washington D.C.",
+    "country": "United States",
+    "timezone": "America/New_York",
+    "latitude": 38.9072,
+    "longitude": -77.0369
+  },
+  {
+    "name": "London",
+    "country": "United Kingdom",
+    "timezone": "Europe/London",
+    "latitude": 51.5074,
+    "longitude": -0.1278
+  },
+  {
+    "name": "Paris",
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "latitude": 48.8566,
+    "longitude": 2.3522
+  },
+  {
+    "name": "Berlin",
+    "country": "Germany",
+    "timezone": "Europe/Berlin",
+    "latitude": 52.5200,
+    "longitude": 13.4050
+  },
+  {
+    "name": "Madrid",
+    "country": "Spain",
+    "timezone": "Europe/Madrid",
+    "latitude": 40.4168,
+    "longitude": -3.7038
+  },
+  {
+    "name": "Rome",
+    "country": "Italy",
+    "timezone": "Europe/Rome",
+    "latitude": 41.9028,
+    "longitude": 12.4964
+  },
+  {
+    "name": "Amsterdam",
+    "country": "Netherlands",
+    "timezone": "Europe/Amsterdam",
+    "latitude": 52.3676,
+    "longitude": 4.9041
+  },
+  {
+    "name": "Brussels",
+    "country": "Belgium",
+    "timezone": "Europe/Brussels",
+    "latitude": 50.8503,
+    "longitude": 4.3517
+  },
+  {
+    "name": "Vienna",
+    "country": "Austria",
+    "timezone": "Europe/Vienna",
+    "latitude": 48.2082,
+    "longitude": 16.3738
+  },
+  {
+    "name": "Zurich",
+    "country": "Switzerland",
+    "timezone": "Europe/Zurich",
+    "latitude": 47.3769,
+    "longitude": 8.5417
+  },
+  {
+    "name": "Stockholm",
+    "country": "Sweden",
+    "timezone": "Europe/Stockholm",
+    "latitude": 59.3293,
+    "longitude": 18.0686
+  },
+  {
+    "name": "Oslo",
+    "country": "Norway",
+    "timezone": "Europe/Oslo",
+    "latitude": 59.9139,
+    "longitude": 10.7522
+  },
+  {
+    "name": "Copenhagen",
+    "country": "Denmark",
+    "timezone": "Europe/Copenhagen",
+    "latitude": 55.6761,
+    "longitude": 12.5683
+  },
+  {
+    "name": "Helsinki",
+    "country": "Finland",
+    "timezone": "Europe/Helsinki",
+    "latitude": 60.1699,
+    "longitude": 24.9384
+  },
+  {
+    "name": "Warsaw",
+    "country": "Poland",
+    "timezone": "Europe/Warsaw",
+    "latitude": 52.2297,
+    "longitude": 21.0122
+  },
+  {
+    "name": "Prague",
+    "country": "Czech Republic",
+    "timezone": "Europe/Prague",
+    "latitude": 50.0755,
+    "longitude": 14.4378
+  },
+  {
+    "name": "Budapest",
+    "country": "Hungary",
+    "timezone": "Europe/Budapest",
+    "latitude": 47.4979,
+    "longitude": 19.0402
+  },
+  {
+    "name": "Lisbon",
+    "country": "Portugal",
+    "timezone": "Europe/Lisbon",
+    "latitude": 38.7223,
+    "longitude": -9.1393
+  },
+  {
+    "name": "Dublin",
+    "country": "Ireland",
+    "timezone": "Europe/Dublin",
+    "latitude": 53.3498,
+    "longitude": -6.2603
+  },
+  {
+    "name": "Athens",
+    "country": "Greece",
+    "timezone": "Europe/Athens",
+    "latitude": 37.9838,
+    "longitude": 23.7275
+  },
+  {
+    "name": "Bucharest",
+    "country": "Romania",
+    "timezone": "Europe/Bucharest",
+    "latitude": 44.4268,
+    "longitude": 26.1025
+  },
+  {
+    "name": "Moscow",
+    "country": "Russia",
+    "timezone": "Europe/Moscow",
+    "latitude": 55.7558,
+    "longitude": 37.6173
+  },
+  {
+    "name": "Kyiv",
+    "country": "Ukraine",
+    "timezone": "Europe/Kyiv",
+    "latitude": 50.4501,
+    "longitude": 30.5234
+  },
+  {
+    "name": "Barcelona",
+    "country": "Spain",
+    "timezone": "Europe/Madrid",
+    "latitude": 41.3851,
+    "longitude": 2.1734
+  },
+  {
+    "name": "Milan",
+    "country": "Italy",
+    "timezone": "Europe/Rome",
+    "latitude": 45.4642,
+    "longitude": 9.1900
+  },
+  {
+    "name": "Munich",
+    "country": "Germany",
+    "timezone": "Europe/Berlin",
+    "latitude": 48.1351,
+    "longitude": 11.5820
+  },
+  {
+    "name": "Istanbul",
+    "country": "Turkey",
+    "timezone": "Europe/Istanbul",
+    "latitude": 41.0082,
+    "longitude": 28.9784
+  },
+  {
+    "name": "Tokyo",
+    "country": "Japan",
+    "timezone": "Asia/Tokyo",
+    "latitude": 35.6762,
+    "longitude": 139.6503
+  },
+  {
+    "name": "Shanghai",
+    "country": "China",
+    "timezone": "Asia/Shanghai",
+    "latitude": 31.2304,
+    "longitude": 121.4737
+  },
+  {
+    "name": "Beijing",
+    "country": "China",
+    "timezone": "Asia/Shanghai",
+    "latitude": 39.9042,
+    "longitude": 116.4074
+  },
+  {
+    "name": "Hong Kong",
+    "country": "China",
+    "timezone": "Asia/Hong_Kong",
+    "latitude": 22.3193,
+    "longitude": 114.1694
+  },
+  {
+    "name": "Singapore",
+    "country": "Singapore",
+    "timezone": "Asia/Singapore",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Seoul",
+    "country": "South Korea",
+    "timezone": "Asia/Seoul",
+    "latitude": 37.5665,
+    "longitude": 126.9780
+  },
+  {
+    "name": "Mumbai",
+    "country": "India",
+    "timezone": "Asia/Kolkata",
+    "latitude": 19.0760,
+    "longitude": 72.8777
+  },
+  {
+    "name": "New Delhi",
+    "country": "India",
+    "timezone": "Asia/Kolkata",
+    "latitude": 28.6139,
+    "longitude": 77.2090
+  },
+  {
+    "name": "Bangalore",
+    "country": "India",
+    "timezone": "Asia/Kolkata",
+    "latitude": 12.9716,
+    "longitude": 77.5946
+  },
+  {
+    "name": "Kolkata",
+    "country": "India",
+    "timezone": "Asia/Kolkata",
+    "latitude": 22.5726,
+    "longitude": 88.3639
+  },
+  {
+    "name": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "latitude": 13.7563,
+    "longitude": 100.5018
+  },
+  {
+    "name": "Jakarta",
+    "country": "Indonesia",
+    "timezone": "Asia/Jakarta",
+    "latitude": -6.2088,
+    "longitude": 106.8456
+  },
+  {
+    "name": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "latitude": 3.1390,
+    "longitude": 101.6869
+  },
+  {
+    "name": "Manila",
+    "country": "Philippines",
+    "timezone": "Asia/Manila",
+    "latitude": 14.5995,
+    "longitude": 120.9842
+  },
+  {
+    "name": "Taipei",
+    "country": "Taiwan",
+    "timezone": "Asia/Taipei",
+    "latitude": 25.0330,
+    "longitude": 121.5654
+  },
+  {
+    "name": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "latitude": 10.8231,
+    "longitude": 106.6297
+  },
+  {
+    "name": "Dhaka",
+    "country": "Bangladesh",
+    "timezone": "Asia/Dhaka",
+    "latitude": 23.8103,
+    "longitude": 90.4125
+  },
+  {
+    "name": "Karachi",
+    "country": "Pakistan",
+    "timezone": "Asia/Karachi",
+    "latitude": 24.8607,
+    "longitude": 67.0011
+  },
+  {
+    "name": "Islamabad",
+    "country": "Pakistan",
+    "timezone": "Asia/Karachi",
+    "latitude": 33.6844,
+    "longitude": 73.0479
+  },
+  {
+    "name": "Kathmandu",
+    "country": "Nepal",
+    "timezone": "Asia/Kathmandu",
+    "latitude": 27.7172,
+    "longitude": 85.3240
+  },
+  {
+    "name": "Colombo",
+    "country": "Sri Lanka",
+    "timezone": "Asia/Colombo",
+    "latitude": 6.9271,
+    "longitude": 79.8612
+  },
+  {
+    "name": "Yangon",
+    "country": "Myanmar",
+    "timezone": "Asia/Yangon",
+    "latitude": 16.8661,
+    "longitude": 96.1951
+  },
+  {
+    "name": "Almaty",
+    "country": "Kazakhstan",
+    "timezone": "Asia/Almaty",
+    "latitude": 43.2220,
+    "longitude": 76.8512
+  },
+  {
+    "name": "Tashkent",
+    "country": "Uzbekistan",
+    "timezone": "Asia/Tashkent",
+    "latitude": 41.2995,
+    "longitude": 69.2401
+  },
+  {
+    "name": "Vladivostok",
+    "country": "Russia",
+    "timezone": "Asia/Vladivostok",
+    "latitude": 43.1155,
+    "longitude": 131.8855
+  },
+  {
+    "name": "Novosibirsk",
+    "country": "Russia",
+    "timezone": "Asia/Novosibirsk",
+    "latitude": 55.0084,
+    "longitude": 82.9357
+  },
+  {
+    "name": "Yekaterinburg",
+    "country": "Russia",
+    "timezone": "Asia/Yekaterinburg",
+    "latitude": 56.8389,
+    "longitude": 60.6057
+  },
+  {
+    "name": "Dubai",
+    "country": "United Arab Emirates",
+    "timezone": "Asia/Dubai",
+    "latitude": 25.2048,
+    "longitude": 55.2708
+  },
+  {
+    "name": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "timezone": "Asia/Dubai",
+    "latitude": 24.4539,
+    "longitude": 54.3773
+  },
+  {
+    "name": "Doha",
+    "country": "Qatar",
+    "timezone": "Asia/Qatar",
+    "latitude": 25.2854,
+    "longitude": 51.5310
+  },
+  {
+    "name": "Riyadh",
+    "country": "Saudi Arabia",
+    "timezone": "Asia/Riyadh",
+    "latitude": 24.7136,
+    "longitude": 46.6753
+  },
+  {
+    "name": "Jeddah",
+    "country": "Saudi Arabia",
+    "timezone": "Asia/Riyadh",
+    "latitude": 21.4858,
+    "longitude": 39.1925
+  },
+  {
+    "name": "Mecca",
+    "country": "Saudi Arabia",
+    "timezone": "Asia/Riyadh",
+    "latitude": 21.3891,
+    "longitude": 39.8579
+  },
+  {
+    "name": "Medina",
+    "country": "Saudi Arabia",
+    "timezone": "Asia/Riyadh",
+    "latitude": 24.5247,
+    "longitude": 39.5692
+  },
+  {
+    "name": "Kuwait City",
+    "country": "Kuwait",
+    "timezone": "Asia/Kuwait",
+    "latitude": 29.3759,
+    "longitude": 47.9774
+  },
+  {
+    "name": "Muscat",
+    "country": "Oman",
+    "timezone": "Asia/Muscat",
+    "latitude": 23.5880,
+    "longitude": 58.3829
+  },
+  {
+    "name": "Manama",
+    "country": "Bahrain",
+    "timezone": "Asia/Bahrain",
+    "latitude": 26.2285,
+    "longitude": 50.5860
+  },
+  {
+    "name": "Amman",
+    "country": "Jordan",
+    "timezone": "Asia/Amman",
+    "latitude": 31.9454,
+    "longitude": 35.9284
+  },
+  {
+    "name": "Beirut",
+    "country": "Lebanon",
+    "timezone": "Asia/Beirut",
+    "latitude": 33.8938,
+    "longitude": 35.5018
+  },
+  {
+    "name": "Baghdad",
+    "country": "Iraq",
+    "timezone": "Asia/Baghdad",
+    "latitude": 33.3152,
+    "longitude": 44.3661
+  },
+  {
+    "name": "Damascus",
+    "country": "Syria",
+    "timezone": "Asia/Damascus",
+    "latitude": 33.5138,
+    "longitude": 36.2765
+  },
+  {
+    "name": "Tehran",
+    "country": "Iran",
+    "timezone": "Asia/Tehran",
+    "latitude": 35.6892,
+    "longitude": 51.3890
+  },
+  {
+    "name": "Baku",
+    "country": "Azerbaijan",
+    "timezone": "Asia/Baku",
+    "latitude": 40.4093,
+    "longitude": 49.8671
+  },
+  {
+    "name": "Tbilisi",
+    "country": "Georgia",
+    "timezone": "Asia/Tbilisi",
+    "latitude": 41.7151,
+    "longitude": 44.8271
+  },
+  {
+    "name": "Yerevan",
+    "country": "Armenia",
+    "timezone": "Asia/Yerevan",
+    "latitude": 40.1792,
+    "longitude": 44.4991
+  },
+  {
+    "name": "Jerusalem",
+    "country": "Israel",
+    "timezone": "Asia/Jerusalem",
+    "latitude": 31.7683,
+    "longitude": 35.2137
+  },
+  {
+    "name": "Tel Aviv",
+    "country": "Israel",
+    "timezone": "Asia/Jerusalem",
+    "latitude": 32.0853,
+    "longitude": 34.7818
+  },
+  {
+    "name": "Kabul",
+    "country": "Afghanistan",
+    "timezone": "Asia/Kabul",
+    "latitude": 34.5553,
+    "longitude": 69.2075
+  },
+  {
+    "name": "Cairo",
+    "country": "Egypt",
+    "timezone": "Africa/Cairo",
+    "latitude": 30.0444,
+    "longitude": 31.2357
+  },
+  {
+    "name": "Lagos",
+    "country": "Nigeria",
+    "timezone": "Africa/Lagos",
+    "latitude": 6.5244,
+    "longitude": 3.3792
+  },
+  {
+    "name": "Johannesburg",
+    "country": "South Africa",
+    "timezone": "Africa/Johannesburg",
+    "latitude": -26.2041,
+    "longitude": 28.0473
+  },
+  {
+    "name": "Cape Town",
+    "country": "South Africa",
+    "timezone": "Africa/Johannesburg",
+    "latitude": -33.9249,
+    "longitude": 18.4241
+  },
+  {
+    "name": "Nairobi",
+    "country": "Kenya",
+    "timezone": "Africa/Nairobi",
+    "latitude": -1.2921,
+    "longitude": 36.8219
+  },
+  {
+    "name": "Casablanca",
+    "country": "Morocco",
+    "timezone": "Africa/Casablanca",
+    "latitude": 33.5731,
+    "longitude": -7.5898
+  },
+  {
+    "name": "Accra",
+    "country": "Ghana",
+    "timezone": "Africa/Accra",
+    "latitude": 5.6037,
+    "longitude": -0.1870
+  },
+  {
+    "name": "Addis Ababa",
+    "country": "Ethiopia",
+    "timezone": "Africa/Addis_Ababa",
+    "latitude": 9.0250,
+    "longitude": 38.7469
+  },
+  {
+    "name": "Dar es Salaam",
+    "country": "Tanzania",
+    "timezone": "Africa/Dar_es_Salaam",
+    "latitude": -6.7924,
+    "longitude": 39.2083
+  },
+  {
+    "name": "Kinshasa",
+    "country": "Democratic Republic of the Congo",
+    "timezone": "Africa/Kinshasa",
+    "latitude": -4.4419,
+    "longitude": 15.2663
+  },
+  {
+    "name": "Algiers",
+    "country": "Algeria",
+    "timezone": "Africa/Algiers",
+    "latitude": 36.7538,
+    "longitude": 3.0588
+  },
+  {
+    "name": "Tunis",
+    "country": "Tunisia",
+    "timezone": "Africa/Tunis",
+    "latitude": 36.8065,
+    "longitude": 10.1815
+  },
+  {
+    "name": "Tripoli",
+    "country": "Libya",
+    "timezone": "Africa/Tripoli",
+    "latitude": 32.8872,
+    "longitude": 13.1913
+  },
+  {
+    "name": "Khartoum",
+    "country": "Sudan",
+    "timezone": "Africa/Khartoum",
+    "latitude": 15.5007,
+    "longitude": 32.5599
+  },
+  {
+    "name": "Luanda",
+    "country": "Angola",
+    "timezone": "Africa/Luanda",
+    "latitude": -8.8390,
+    "longitude": 13.2894
+  },
+  {
+    "name": "Kampala",
+    "country": "Uganda",
+    "timezone": "Africa/Kampala",
+    "latitude": 0.3476,
+    "longitude": 32.5825
+  },
+  {
+    "name": "Dakar",
+    "country": "Senegal",
+    "timezone": "Africa/Dakar",
+    "latitude": 14.7167,
+    "longitude": -17.4677
+  },
+  {
+    "name": "Abuja",
+    "country": "Nigeria",
+    "timezone": "Africa/Lagos",
+    "latitude": 9.0579,
+    "longitude": 7.4951
+  },
+  {
+    "name": "Sao Paulo",
+    "country": "Brazil",
+    "timezone": "America/Sao_Paulo",
+    "latitude": -23.5505,
+    "longitude": -46.6333
+  },
+  {
+    "name": "Rio de Janeiro",
+    "country": "Brazil",
+    "timezone": "America/Sao_Paulo",
+    "latitude": -22.9068,
+    "longitude": -43.1729
+  },
+  {
+    "name": "Buenos Aires",
+    "country": "Argentina",
+    "timezone": "America/Argentina/Buenos_Aires",
+    "latitude": -34.6037,
+    "longitude": -58.3816
+  },
+  {
+    "name": "Lima",
+    "country": "Peru",
+    "timezone": "America/Lima",
+    "latitude": -12.0464,
+    "longitude": -77.0428
+  },
+  {
+    "name": "Bogota",
+    "country": "Colombia",
+    "timezone": "America/Bogota",
+    "latitude": 4.7110,
+    "longitude": -74.0721
+  },
+  {
+    "name": "Santiago",
+    "country": "Chile",
+    "timezone": "America/Santiago",
+    "latitude": -33.4489,
+    "longitude": -70.6693
+  },
+  {
+    "name": "Caracas",
+    "country": "Venezuela",
+    "timezone": "America/Caracas",
+    "latitude": 10.4806,
+    "longitude": -66.9036
+  },
+  {
+    "name": "Montevideo",
+    "country": "Uruguay",
+    "timezone": "America/Montevideo",
+    "latitude": -34.9011,
+    "longitude": -56.1645
+  },
+  {
+    "name": "Quito",
+    "country": "Ecuador",
+    "timezone": "America/Guayaquil",
+    "latitude": -0.1807,
+    "longitude": -78.4678
+  },
+  {
+    "name": "La Paz",
+    "country": "Bolivia",
+    "timezone": "America/La_Paz",
+    "latitude": -16.4897,
+    "longitude": -68.1193
+  },
+  {
+    "name": "Asuncion",
+    "country": "Paraguay",
+    "timezone": "America/Asuncion",
+    "latitude": -25.2637,
+    "longitude": -57.5759
+  },
+  {
+    "name": "Medellín",
+    "country": "Colombia",
+    "timezone": "America/Bogota",
+    "latitude": 6.2442,
+    "longitude": -75.5812
+  },
+  {
+    "name": "Toronto",
+    "country": "Canada",
+    "timezone": "America/Toronto",
+    "latitude": 43.6532,
+    "longitude": -79.3832
+  },
+  {
+    "name": "Vancouver",
+    "country": "Canada",
+    "timezone": "America/Vancouver",
+    "latitude": 49.2827,
+    "longitude": -123.1207
+  },
+  {
+    "name": "Montreal",
+    "country": "Canada",
+    "timezone": "America/Toronto",
+    "latitude": 45.5017,
+    "longitude": -73.5673
+  },
+  {
+    "name": "Calgary",
+    "country": "Canada",
+    "timezone": "America/Edmonton",
+    "latitude": 51.0447,
+    "longitude": -114.0719
+  },
+  {
+    "name": "Edmonton",
+    "country": "Canada",
+    "timezone": "America/Edmonton",
+    "latitude": 53.5461,
+    "longitude": -113.4938
+  },
+  {
+    "name": "Winnipeg",
+    "country": "Canada",
+    "timezone": "America/Winnipeg",
+    "latitude": 49.8951,
+    "longitude": -97.1384
+  },
+  {
+    "name": "Halifax",
+    "country": "Canada",
+    "timezone": "America/Halifax",
+    "latitude": 44.6488,
+    "longitude": -63.5752
+  },
+  {
+    "name": "St. John's",
+    "country": "Canada",
+    "timezone": "America/St_Johns",
+    "latitude": 47.5615,
+    "longitude": -52.7126
+  },
+  {
+    "name": "Mexico City",
+    "country": "Mexico",
+    "timezone": "America/Mexico_City",
+    "latitude": 19.4326,
+    "longitude": -99.1332
+  },
+  {
+    "name": "Cancun",
+    "country": "Mexico",
+    "timezone": "America/Cancun",
+    "latitude": 21.1619,
+    "longitude": -86.8515
+  },
+  {
+    "name": "Panama City",
+    "country": "Panama",
+    "timezone": "America/Panama",
+    "latitude": 8.9824,
+    "longitude": -79.5199
+  },
+  {
+    "name": "San Jose",
+    "country": "Costa Rica",
+    "timezone": "America/Costa_Rica",
+    "latitude": 9.9281,
+    "longitude": -84.0907
+  },
+  {
+    "name": "Havana",
+    "country": "Cuba",
+    "timezone": "America/Havana",
+    "latitude": 23.1136,
+    "longitude": -82.3666
+  },
+  {
+    "name": "Kingston",
+    "country": "Jamaica",
+    "timezone": "America/Jamaica",
+    "latitude": 18.0179,
+    "longitude": -76.8099
+  },
+  {
+    "name": "Guatemala City",
+    "country": "Guatemala",
+    "timezone": "America/Guatemala",
+    "latitude": 14.6349,
+    "longitude": -90.5069
+  },
+  {
+    "name": "Sydney",
+    "country": "Australia",
+    "timezone": "Australia/Sydney",
+    "latitude": -33.8688,
+    "longitude": 151.2093
+  },
+  {
+    "name": "Melbourne",
+    "country": "Australia",
+    "timezone": "Australia/Melbourne",
+    "latitude": -37.8136,
+    "longitude": 144.9631
+  },
+  {
+    "name": "Brisbane",
+    "country": "Australia",
+    "timezone": "Australia/Brisbane",
+    "latitude": -27.4698,
+    "longitude": 153.0251
+  },
+  {
+    "name": "Perth",
+    "country": "Australia",
+    "timezone": "Australia/Perth",
+    "latitude": -31.9505,
+    "longitude": 115.8605
+  },
+  {
+    "name": "Adelaide",
+    "country": "Australia",
+    "timezone": "Australia/Adelaide",
+    "latitude": -34.9285,
+    "longitude": 138.6007
+  },
+  {
+    "name": "Darwin",
+    "country": "Australia",
+    "timezone": "Australia/Darwin",
+    "latitude": -12.4634,
+    "longitude": 130.8456
+  },
+  {
+    "name": "Auckland",
+    "country": "New Zealand",
+    "timezone": "Pacific/Auckland",
+    "latitude": -36.8485,
+    "longitude": 174.7633
+  },
+  {
+    "name": "Wellington",
+    "country": "New Zealand",
+    "timezone": "Pacific/Auckland",
+    "latitude": -41.2865,
+    "longitude": 174.7762
+  },
+  {
+    "name": "Fiji",
+    "country": "Fiji",
+    "timezone": "Pacific/Fiji",
+    "latitude": -17.7134,
+    "longitude": 178.0650
+  },
+  {
+    "name": "Apia",
+    "country": "Samoa",
+    "timezone": "Pacific/Apia",
+    "latitude": -13.8333,
+    "longitude": -171.7500
+  },
+  {
+    "name": "Noumea",
+    "country": "New Caledonia",
+    "timezone": "Pacific/Noumea",
+    "latitude": -22.2558,
+    "longitude": 166.4505
+  },
+  {
+    "name": "Port Moresby",
+    "country": "Papua New Guinea",
+    "timezone": "Pacific/Port_Moresby",
+    "latitude": -9.4438,
+    "longitude": 147.1803
+  },
+  {
+    "name": "Reykjavik",
+    "country": "Iceland",
+    "timezone": "Atlantic/Reykjavik",
+    "latitude": 64.1466,
+    "longitude": -21.9426
+  },
+  {
+    "name": "Sana'a",
+    "country": "Yemen",
+    "timezone": "Asia/Aden",
+    "latitude": 15.3694,
+    "longitude": 44.1910
+  },
+  {
+    "name": "Nicosia",
+    "country": "Cyprus",
+    "timezone": "Asia/Nicosia",
+    "latitude": 35.1856,
+    "longitude": 33.3823
+  },
+  {
+    "name": "Ankara",
+    "country": "Turkey",
+    "timezone": "Europe/Istanbul",
+    "latitude": 39.9334,
+    "longitude": 32.8597
+  },
+  {
+    "name": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "latitude": 11.5564,
+    "longitude": 104.9282
+  },
+  {
+    "name": "Ulaanbaatar",
+    "country": "Mongolia",
+    "timezone": "Asia/Ulaanbaatar",
+    "latitude": 47.8864,
+    "longitude": 106.9057
+  },
+  {
+    "name": "Krasnoyarsk",
+    "country": "Russia",
+    "timezone": "Asia/Krasnoyarsk",
+    "latitude": 56.0153,
+    "longitude": 92.8932
+  },
+  {
+    "name": "Irkutsk",
+    "country": "Russia",
+    "timezone": "Asia/Irkutsk",
+    "latitude": 52.2870,
+    "longitude": 104.3050
+  },
+  {
+    "name": "Magadan",
+    "country": "Russia",
+    "timezone": "Asia/Magadan",
+    "latitude": 59.5612,
+    "longitude": 150.8003
+  },
+  {
+    "name": "Kamchatka",
+    "country": "Russia",
+    "timezone": "Asia/Kamchatka",
+    "latitude": 53.0167,
+    "longitude": 158.6500
+  },
+  {
+    "name": "Samara",
+    "country": "Russia",
+    "timezone": "Europe/Samara",
+    "latitude": 53.1959,
+    "longitude": 50.1002
+  },
+  {
+    "name": "Omsk",
+    "country": "Russia",
+    "timezone": "Asia/Omsk",
+    "latitude": 54.9885,
+    "longitude": 73.3242
+  },
+  {
+    "name": "Maputo",
+    "country": "Mozambique",
+    "timezone": "Africa/Maputo",
+    "latitude": -25.9692,
+    "longitude": 32.5732
+  },
+  {
+    "name": "Harare",
+    "country": "Zimbabwe",
+    "timezone": "Africa/Harare",
+    "latitude": -17.8252,
+    "longitude": 31.0335
+  },
+  {
+    "name": "Lusaka",
+    "country": "Zambia",
+    "timezone": "Africa/Lusaka",
+    "latitude": -15.3875,
+    "longitude": 28.3228
+  }
+]
